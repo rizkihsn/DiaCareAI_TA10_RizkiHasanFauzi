@@ -59,6 +59,7 @@ npm run dev
 1. Push proyek ke repository GitHub lalu hubungkan lewat **Add New → Project** di <https://vercel.com>.
 2. Framework **Vite** terdeteksi otomatis dari `vercel.json`, dan backend Python di `api/index.py` berjalan sebagai Vercel Serverless Function.
 3. Setelah deploy selesai, verifikasi endpoint `/api/health` menampilkan `{"status":"ok", ...}`.
+4. Catatan: `requirements.txt` hanya memuat `flask` dan `numpy` agar ukuran fungsi serverless Vercel tetap jauh di bawah batas 225 MB (`api/index.py` menghitung KNN identik menggunakan parameter terstandar dari `api/model/meta.json`, dan otomatis memakai `knn_pipeline.joblib` bila `scikit-learn` & `joblib` terpasang secara lokal).
 
 ## Endpoint API
 
