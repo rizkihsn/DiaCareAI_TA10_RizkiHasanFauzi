@@ -1,4 +1,4 @@
-import { ANATOMY_HOTSPOTS } from "../../data/clinicalData";
+import { ANATOMY_HOTSPOTS } from "../../constants/clinicalData";
 
 /* Ilustrasi anatomi tubuh perempuan bergaya kaca 3D dengan pankreas & jalur glikemik interaktif */
 export default function FemaleAnatomy({

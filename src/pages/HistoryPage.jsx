@@ -6,7 +6,7 @@ import { Badge, Button, Card, PageHeading, SlideDrawer } from "../components/ui"
 import { GaugeBar } from "../components/charts/RiskGauge";
 import { BiomarkerRangeTile } from "../components/charts/BiomarkerSpectrum";
 import { useActiveCase, useHistory, useMeta } from "../context/AppState";
-import { FEATURE_INFO } from "../data/clinicalData";
+import { FEATURE_INFO } from "../constants/clinicalData";
 
 const when = (ts) =>
   new Date(ts).toLocaleString("id-ID", {

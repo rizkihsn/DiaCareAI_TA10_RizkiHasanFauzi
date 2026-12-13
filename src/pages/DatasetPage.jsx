@@ -5,7 +5,7 @@ import { CorrelationHeatmap, Donut, HatchBars } from "../components/charts/Matri
 import { PercentileCompareCard } from "../components/charts/BiomarkerSpectrum";
 import { PopulationTrajectoryChart } from "../components/charts/TimelineCurve";
 import { useMeta } from "../context/AppState";
-import { FEATURE_INFO } from "../data/clinicalData";
+import { FEATURE_INFO } from "../constants/clinicalData";
 
 const n = (v, d = 2) =>
   Number(v).toLocaleString("id-ID", { maximumFractionDigits: d });

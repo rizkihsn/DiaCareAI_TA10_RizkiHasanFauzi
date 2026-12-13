@@ -22,7 +22,7 @@ import {
 import { DarkRiskReportCard } from "../components/charts/RiskGauge";
 import { MiniSparkline, PopulationTrajectoryChart } from "../components/charts/TimelineCurve";
 import { useActiveCase, useHistory, useMeta } from "../context/AppState";
-import { FEATURE_INFO, classifyBiomarker } from "../data/clinicalData";
+import { FEATURE_INFO, classifyBiomarker } from "../constants/clinicalData";
 
 export default function Dashboard() {
   const { meta } = useMeta();

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { FEATURE_INFO, classifyBiomarker } from "../../data/clinicalData";
+import { FEATURE_INFO, classifyBiomarker } from "../../constants/clinicalData";
 import { fmtNum } from "../ui";
 
 /* Kartu mini biomarker berspektrum (mengacu pada kartu HbA1c/VLDL/MCH di video 00:00-00:01) */

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { CountUp } from "../ui";
-import { FEATURE_INFO } from "../../data/clinicalData";
+import { FEATURE_INFO } from "../../constants/clinicalData";
 
 const fmt = (n, d = 0) =>
   Number(n).toLocaleString("id-ID", { maximumFractionDigits: d, minimumFractionDigits: d });

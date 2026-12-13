@@ -25,7 +25,7 @@ Dataset: [Pima Indians Diabetes (Kaggle)](https://www.kaggle.com/datasets/amarzo
 │  │  ├─ medical/                                # anatomi perempuan interaktif & drawer klinis
 │  │  └─ ui/                                     # komponen kartu kaca, tombol, badge & slide drawer
 │  ├─ context/AppState.jsx                       # state metadata, riwayat browser & pasien aktif
-│  ├─ data/clinicalData.js                       # referensi ambang medis & hotspot anatomi
+│  ├─ constants/clinicalData.js                 # referensi ambang medis & hotspot anatomi
 │  ├─ pages/                                     # Dashboard, Predict, History, Performance, Dataset, About
 │  └─ services/api.js                            # klien HTTP menuju endpoint /api
 ├─ vercel.json · requirements.txt · .python-version · .vercelignore

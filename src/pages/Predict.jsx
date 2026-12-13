@@ -17,7 +17,7 @@ import ClinicalDrawer from "../components/medical/ClinicalDrawer";
 import { DarkRiskReportCard } from "../components/charts/RiskGauge";
 import { BiomarkerRangeTile } from "../components/charts/BiomarkerSpectrum";
 import { useActiveCase, useHistory, useMeta } from "../context/AppState";
-import { FEATURE_INFO, classifyBiomarker } from "../data/clinicalData";
+import { FEATURE_INFO, classifyBiomarker } from "../constants/clinicalData";
 import { postPredict } from "../services/api";
 
 const STEPS = [

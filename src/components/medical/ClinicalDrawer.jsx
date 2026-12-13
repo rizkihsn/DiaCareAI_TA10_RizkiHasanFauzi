@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Activity, Info, TrendingUp } from "lucide-react";
 import { Badge, SlideDrawer, fmtNum } from "../ui";
-import { FEATURE_INFO, classifyBiomarker } from "../../data/clinicalData";
+import { FEATURE_INFO, classifyBiomarker } from "../../constants/clinicalData";
 import { HatchBars } from "../charts/MatrixCharts";
 
 /* Panel geser kaca dari kanan (referensi video 00:02-00:04) untuk pemantauan biomarker mendalam */
